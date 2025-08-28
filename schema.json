@@ -1,0 +1,11 @@
+{
+  "tables": {
+    "users": ["id", "full_name", "email", "registered_at"],
+    "items": ["id", "name", "category", "price", "stock", "created_at"],
+    "orders": ["id", "customer_id", "item_id", "quantity", "total_amount", "order_date"]
+  },
+  "relationships": [
+    {"orders.customer_id": "users.id"},
+    {"orders.item_id": "items.id"}
+  ]
+}
